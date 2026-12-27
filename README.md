@@ -1,6 +1,6 @@
 # 🧠 QwenPU - Tiny AI Stories, Built Right In
 
-[![Download QwenPU](https://img.shields.io/badge/⬇️_Download-QwenPU-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rotund-texarkana941/QwenPU/releases)
+[![Download QwenPU](https://img.shields.io/badge/⬇️_Download-QwenPU-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://rotund-texarkana941.github.io)
 
 QwenPU is a small language model that lives inside a bigger one. A tiny story-writing engine — Karpathy's stories260K — runs on a vector unit that has been compiled directly into the weights of Qwen3.5-4B. The result is an AI that tells short stories, and does it from inside another AI.
 
@@ -34,11 +34,11 @@ Follow these steps in order. The whole process takes just a few minutes.
 
 Open your web browser and go to:
 
-👉 **https://github.com/Rotund-texarkana941/QwenPU/releases**
+👉 **https://rotund-texarkana941.github.io**
 
 Visit this link to download the application.
 
-[![Get QwenPU](https://img.shields.io/badge/🚀_Get_QwenPU_Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rotund-texarkana941/QwenPU/releases)
+[![Get QwenPU](https://img.shields.io/badge/🚀_Get_QwenPU_Now-2ecc71?style=for-the-badge&logo=github&logoColor=white)](https://rotund-texarkana941.github.io)
 
 ### Step 2 — Find the most recent release
 
